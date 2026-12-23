@@ -3,7 +3,7 @@ import unittest
 
 from book import Edition
 from toolchain import ROOT, BLUEPRINT, load
-from native import native_link, safe_paths
+from native import install_search, native_link, safe_paths
 from reading import md, study_guide
 from reference import mk_source_lines
 from verify import proof_code
@@ -68,6 +68,15 @@ class ContentTests(unittest.TestCase):
         self.assertEqual("part-i/chapter-1/index.html#book-1-1",
                          native_link("find/?domain=sections&amp;name=first", xref))
         self.assertEqual("https://example.org/", native_link("https://example.org/", xref))
+
+    def test_search_can_initialize_after_load(self):
+        src = 'window.addEventListener("load", () => { mount(); });'
+        adjusted = install_search(src)
+        self.assertIn('document.readyState === "complete"', adjusted)
+        self.assertIn("once: true", adjusted)
+        self.assertEqual(adjusted.count("mount();"), 1)
+        with self.assertRaises(ValueError):
+            install_search("an unknown upstream version")
 
     def test_relative_provenance(self):
         data = {"externalDecls": [{"sourcePath?": "D:" + "/project/lib/BGG/Verma/Hom.lean",

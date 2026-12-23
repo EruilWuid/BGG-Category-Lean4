@@ -124,6 +124,18 @@ def compact_manifest(data, target, api):
             }
 
 
+def install_search(script):
+    """The native search module may finish loading after the window load event."""
+    listener = 'window.addEventListener("load", () => {'
+    require(script.count(listener) == 1, "Review the pinned Verso search initializer")
+    return script.replace(listener, '''// BGG edition: also initialize after a deferred HTTP module import.
+const whenLoaded = (fn) => {
+    if (document.readyState === "complete") fn();
+    else window.addEventListener("load", fn, {once: true});
+};
+whenLoaded(() => {''')
+
+
 def prepare_native(root, dest, book, api):
     src = library_path()
     folder = dest / "verso"
@@ -166,6 +178,8 @@ def prepare_native(root, dest, book, api):
             write(target, json.dumps(data, ensure_ascii=False, separators=(",", ":")))
             continue
         s = p.read_text(encoding="utf-8-sig")
+        if rel.as_posix() == "-verso-search/search-init.js":
+            s = install_search(s)
         if rel.as_posix() == "-verso-data/katex/katex.css":
             s = local_fonts(s, p.parent)
         if p.suffix == ".html":
