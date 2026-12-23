@@ -1,0 +1,287 @@
+{
+  "0": {
+    "question": "Which structure will the representation theory use?",
+    "summary": "A root decomposition, the two orders and ordered monomials fix the language of the book.",
+    "text": "The choice of positive roots gives two nilpotent Lie algebras. Ordering their root vectors on opposite sides of a Cartan basis turns the triangular decomposition into a factorization of the enveloping algebra. This is the linear algebra behind the free negative part of a Verma module.",
+    "code": "The PBW construction takes an explicit finite basis indexed by Fin n over a commutative ring. The order lives on these indices. In the weight files, a base of the root system supplies the simple-root indices. Choosing either basis has mathematical consequences for the formulas, so both choices are visible arguments.",
+    "labels": [
+      "triangular_decomposition",
+      "weyl_length",
+      "bruhat_subword",
+      "pbw_basis",
+      "verma_triangular_factorization"
+    ],
+    "entryPoints": {
+      "triangular_decomposition": "BGG.Lie.RootTriangular.triangularEquiv",
+      "weyl_length": "BGG.Weight.weylLength",
+      "bruhat_subword": "BGG.Weight.weylBruhatLE_iff_reduced_subword",
+      "pbw_basis": "BGG.PBW.orderedMonomialBasis",
+      "verma_triangular_factorization": "BGG.Enveloping.negativeBorelPBWEquiv"
+    }
+  },
+  "1": {
+    "question": "What does one highest vector determine?",
+    "summary": "Construct Verma modules, identify their heads and organize all objects by characters and blocks.",
+    "text": "Begin with the action of a raising operator on a single vector. Universality gives a map from a Verma module, PBW identifies its weight spaces, and the unique highest line gives the simple quotient. The center then constrains which highest weights can occur in a fixed module. Combining these restrictions with finite weight multiplicities proves finite length.",
+    "code": "The library distinguishes a predicate on an existing enveloping module from the full subcategory of objects satisfying that predicate. BGG.Verma.Space is the concrete quotient. Its generator and the unique lift give the simplest entry into the code. Later declarations use categorical objects and a Grothendieck group to turn exact sequences into character identities.",
+    "labels": [
+      "category_o",
+      "verma_module",
+      "verma_universal_property",
+      "verma_weight_basis",
+      "center_hc_isomorphism",
+      "center_category_o_finite_length",
+      "two_character_bases"
+    ],
+    "entryPoints": {
+      "category_o": "BGG.IsInCategoryO",
+      "verma_module": "BGG.Verma.Space",
+      "verma_universal_property": "BGG.HighestWeightQuotient.existsUnique_lift",
+      "verma_weight_basis": "BGG.Verma.monomialBasis",
+      "center_hc_isomorphism": "BGG.Center.harishChandraEquiv",
+      "center_category_o_finite_length": "BGG.IsInCategoryO.isFiniteLength",
+      "two_character_bases": "BGG.vermaCharacterBasis"
+    }
+  },
+  "2": {
+    "question": "How does a character encode a finite module?",
+    "summary": "Pass from a signed Verma expansion to multiplicities, dimensions and a presentation by relations.",
+    "text": "Cancel the common Verma denominator in the alternating character identity. Taking one coefficient gives Kostant’s formula. A different linear functional extracts the dimension without substituting at a singular denominator. The chapter finishes by recovering the finite module from the lowering relations and locating its weights in the Weyl polytope.",
+    "code": "The negative partition convention matters when reading a coefficient. Look for the relative weight in ordered-word coordinates before converting it to a positive deficit. The dimension theorem has a denominator-free companion in the ground field. The character argument uses the resolution from Chapter 6, an intentional cross-chapter dependency.",
+    "labels": [
+      "denominator_forms",
+      "weyl_character",
+      "kostant_formula",
+      "weyl_dimension",
+      "finite_presentation",
+      "weight_diagram"
+    ],
+    "entryPoints": {
+      "denominator_forms": "BGG.Verma.WeylDenominatorForms.q_eq_half_product",
+      "weyl_character": "BGG.Verma.WeylDenominatorForms.character_mul_q",
+      "kostant_formula": "BGG.Verma.KostantStabilization.kostant_sum",
+      "weyl_dimension": "BGG.Verma.WeylDimensionFormula.weyl_dimension_formula",
+      "finite_presentation": "BGG.Verma.DominantMaximal.maximalSubmodule_eq_lowering_spans",
+      "weight_diagram": "BGG.Verma.WeightDiagram.occurs_iff_mem_hull"
+    }
+  },
+  "3": {
+    "question": "How can a projective cover be measured?",
+    "summary": "Develop restricted duality, tensor flags, projective covers and BGG reciprocity.",
+    "text": "Dual Verma modules detect standard factors by Hom. Tensoring a dominant standard with a suitable finite simple gives enough projectives with standard filtrations. Once projective covers split off these objects, the two computations of Hom from a cover to a costandard give reciprocity.",
+    "code": "A Verma filtration stores a chain of submodules, labels and equivalences for its factors. Cover data stores an essential epimorphism. The multiplicity formulas connect these choices to an invariant number, and the duality is a functor out of the opposite category. For explicit algebra, follow the regular rank-one projective to its endomorphism ring.",
+    "labels": [
+      "duality_restricted",
+      "integral_stabilizer_theorem",
+      "proj_tensor_flag",
+      "proj_enough_flagged",
+      "proj_cover",
+      "proj_reciprocity",
+      "sl2_dual_numbers"
+    ],
+    "entryPoints": {
+      "duality_restricted": "BGG.CategoryODuality.obj",
+      "integral_stabilizer_theorem": "BGG.Weight.integralReflectionGroup_eq_rootCosetStabilizer",
+      "proj_tensor_flag": "BGG.Verma.exists_finite_tensorVermaFiltration_with_multiplicities",
+      "proj_enough_flagged": "BGG.CategoryO.projectivePresentation_with_filtration",
+      "proj_cover": "BGG.FiniteLengthProjectiveCover.Cover",
+      "proj_reciprocity": "BGG.Reciprocity.bgg_reciprocity",
+      "sl2_dual_numbers": "BGG.Sl2.endomorphismAlgebra"
+    }
+  },
+  "4": {
+    "question": "When can one Verma module sit inside another?",
+    "summary": "Study injectivity, the one-dimensional Hom bound and embeddings across root hyperplanes.",
+    "text": "Realizing the negative parts as rank-one free modules turns a nonzero map into multiplication by a nonzero element of a domain. Two nonzero maps agree up to a scalar on the simple socle, forcing them to be proportional on the whole module. Integral reflections then build embeddings, and individual examples reveal what this still leaves undecided about arbitrary submodules.",
+    "code": "Several interfaces are useful here. A concrete map can be tested for injectivity, existence of a nonzero map is expressed by the embedding predicate, and a uniform Shapovalov element records a whole root wall. The two forms of the construction are reused separately in the determinant argument.",
+    "labels": [
+      "verma_socle",
+      "verma_nonzero_maps_injective",
+      "hom_dimension",
+      "root_embedding",
+      "actual_blocks",
+      "uniform_element",
+      "d4_counterexample"
+    ],
+    "entryPoints": {
+      "verma_socle": "BGG.Verma.exists_least_simple_submodule",
+      "verma_nonzero_maps_injective": "BGG.Verma.hom_injective",
+      "hom_dimension": "BGG.Verma.finrank_hom_le_one",
+      "root_embedding": "BGG.Verma.reflected_embedding_iff",
+      "actual_blocks": "BGG.ExtOneBlockLinkage.linked_iff_central_and_coset",
+      "uniform_element": "BGG.Verma.exists_normalized_shapovalov_element",
+      "d4_counterexample": "BGG.Examples.TypeD4.Diagram.infinite_submodules_not_generated"
+    }
+  },
+  "5": {
+    "question": "Which simple factors occur, and where does the radical end?",
+    "summary": "Relate strong linkage, the Jantzen filtration and the Shapovalov determinant.",
+    "text": "The BGG criterion identifies occurrence with a chain of integral reflections. Deforming the contravariant form refines that information. Its valuation measures a sum of dimensions, and the determinant turns the sum into a character identity. A multiplicity-one result from Chapter 7 identifies the final nonzero term.",
+    "code": "The actual filtration consists of submodules obtained from the deformed lattice. Distinguish the sum over its positive terms from the characters of the successive quotients. The determinant has two derivations, one using the rank lost on each wall and the other using uniform singular elements. The type A examples test the limits of several stronger assertions.",
+    "labels": [
+      "bgg_criterion",
+      "jantzen_sum",
+      "jantzen_length",
+      "shap_formula",
+      "kernel_wall_power",
+      "uniform_wall_power",
+      "sharp_degree"
+    ],
+    "entryPoints": {
+      "bgg_criterion": "BGG.Verma.embeds_iff_strongLinkage",
+      "jantzen_sum": "BGG.Jantzen.Deformation.actual_character_sum",
+      "jantzen_length": "BGG.Jantzen.Deformation.terminal_eq_socle",
+      "shap_formula": "BGG.Center.shapovalovDeterminant_formula",
+      "kernel_wall_power": "BGG.Center.rootWallPolynomial_pow_dvd_shapovalovDeterminant",
+      "uniform_wall_power": "BGG.Verma.root_wall_power_via_uniform_element",
+      "sharp_degree": "BGG.Center.shapovalov_twice_degree_eq_iff"
+    }
+  },
+  "6": {
+    "question": "Why do the signs in a character formula come from an exact complex?",
+    "summary": "Construct the BGG resolution, analyze its maps and compute Ext and cohomology.",
+    "text": "The weak resolution has the correct standard factors in each degree. Vanishing of first extensions at equal Weyl length splits its terms. Restriction then gives free modules over the negative part, while dualizing gives an acyclic coresolution for a standard source. These two uses of the same sequence explain the cohomology and dimension formulas.",
+    "code": "The files separate the complex from the choice of splittings. ResolutionMaps works with actual components of differentials, while the abelian-category declarations use native Ext and projective dimension. Vanishing is often expressed by Subsingleton. The two sides of the comparison with nilradical cohomology carry genuine weight-space data.",
+    "labels": [
+      "weak_bgg",
+      "bgg_exact",
+      "bott_theorem",
+      "bgg_uniqueness",
+      "pd_regular",
+      "flag_ext_test",
+      "verma_positive_cohomology"
+    ],
+    "entryPoints": {
+      "weak_bgg": "BGG.Verma.WeakBGGRegularSplitting.exists_regularFlag",
+      "bgg_exact": "BGG.Verma.ResolutionMaps.canonical_resolves",
+      "bott_theorem": "BGG.Verma.BottPositiveCohomologyCartan.eigenbasis_lie",
+      "bgg_uniqueness": "BGG.Verma.ResolutionMaps.resolves_iff_cover_conditions",
+      "pd_regular": "BGG.BlockDimensions.orbit_dimensions",
+      "flag_ext_test": "BGG.StandardFiltrationCriterion.standardFiltration_criterion",
+      "verma_positive_cohomology": "BGG.VermaExtPositiveCohomology.extEquiv"
+    }
+  },
+  "7": {
+    "question": "What survives translation to a wall?",
+    "summary": "Translate between blocks, compute reverse flags and characterize self-dual projectives.",
+    "text": "An extremal weight is singled out by a distance argument in a rational root space. This controls translated standards. A simple survives exactly on the required side of each collapsed wall. Adjunction converts that test into a projective-cover calculation. Iterating crossings proves self-duality even for nonintegral antidominant labels.",
+    "code": "Keep track of the domain of each functor. The global version projects first, the central version acts on a fixed generalized character, and the joint version also remembers the root-lattice coset. The transitivity files distinguish equality of characters from natural isomorphism. The last theorem uses the integral Weyl group of the particular weight.",
+    "labels": [
+      "translation",
+      "translation_adjunction",
+      "translated_standards",
+      "upper_survival",
+      "reverse_flag",
+      "wall_independence",
+      "self_dual_cover"
+    ],
+    "entryPoints": {
+      "translation": "BGG.TranslationFunctors.translation",
+      "translation_adjunction": "BGG.TranslationOnCategory.extEquiv",
+      "translated_standards": "BGG.TranslationRootCosetVerma.translated_verma",
+      "upper_survival": "BGG.TranslationRootCosetUpperClosure.nonzero_iff_upperWalls",
+      "reverse_flag": "BGG.TranslationFiber.reverse_coset_character",
+      "wall_independence": "BGG.TranslationComposition.wall_independence",
+      "self_dual_cover": "BGG.TranslationRootCosetSingleWall.projective_self_dual_iff"
+    }
+  },
+  "A": {
+    "question": "How is PBW proved by rewriting?",
+    "summary": "Follow the exchange rules, the Jacobi ambiguity and the representation on ordered words.",
+    "labels": [
+      "exchange_order",
+      "critical_pairs",
+      "normal_form_inverse",
+      "leading_product"
+    ],
+    "entryPoints": {
+      "exchange_order": "BGG.PBW.wordOrder_wf",
+      "critical_pairs": "BGG.PBW.overlap_diamond",
+      "normal_form_inverse": "BGG.PBW.normalFormFromEnveloping_leftInverse",
+      "leading_product": "BGG.PBW.polynomialCoordinates_mul_top_coefficient"
+    }
+  },
+  "B": {
+    "question": "Where do polynomial generators come from?",
+    "summary": "From coroot diagonalization and trace lifts to divided differences and free invariants.",
+    "labels": [
+      "coroot_operator",
+      "center_trace_generation",
+      "nil_coxeter",
+      "invariant_free_basis",
+      "invariant_generator_degrees"
+    ],
+    "entryPoints": {
+      "coroot_operator": "BGG.FiniteRepresentationSl2.isSemisimple_h",
+      "center_trace_generation": "BGG.Center.homogeneous_invariant_mem_harishChandraTopImage",
+      "nil_coxeter": "BGG.Center.WeylReflectionPolynomial.weylDividedDifference_comp",
+      "invariant_free_basis": "BGG.Center.WeylReflectionPolynomial.Chevalley.homogeneousBasis",
+      "invariant_generator_degrees": "BGG.Center.WeylReflectionPolynomial.Chevalley.degrees_length_identity"
+    }
+  },
+  "C": {
+    "question": "Why is a lattice-coset stabilizer a reflection group?",
+    "summary": "Use integer affine walls and carry a fixing word back across fields.",
+    "labels": [
+      "fixed_affine_lift",
+      "affine_stabilizer",
+      "rational_transport"
+    ],
+    "entryPoints": {
+      "fixed_affine_lift": "BGG.Weight.rootCosetStabilizer_affine_fixed_lift",
+      "affine_stabilizer": "BGG.RootAffine.mem_pointWallGroup_iff",
+      "rational_transport": "BGG.Weight.RationalRootBasis.exists_fixed_reflectionWord_of_fixed"
+    }
+  },
+  "D": {
+    "question": "Which length counts integral root walls?",
+    "summary": "Compare minimal reflection words, inversions and the shifted integral subsystem.",
+    "labels": [
+      "length_step",
+      "subsystem_minimum",
+      "positive_wall_bijection"
+    ],
+    "entryPoints": {
+      "length_step": "BGG.RootWords.root_exchange",
+      "subsystem_minimum": "BGG.Jantzen.Deformation.exists_minimal_integralSimpleWord",
+      "positive_wall_bijection": "BGG.Jantzen.Deformation.positiveWallIntegralInversionEquiv"
+    }
+  },
+  "E": {
+    "question": "How do direct factors and socle copies get counted?",
+    "summary": "Prove Krull–Schmidt exchange and the integral socle multiplicity refinement.",
+    "labels": [
+      "fitting_local",
+      "matching_families",
+      "socle_restriction"
+    ],
+    "entryPoints": {
+      "fitting_local": "BGG.KrullSchmidt.local_end",
+      "matching_families": "BGG.KrullSchmidt.unique",
+      "socle_restriction": "BGG.SocleCount.integral_restriction"
+    }
+  },
+  "F": {
+    "question": "Can a subsystem of the Weyl group index a resolution?",
+    "summary": "Build a signed Bruhat differential and use translation to contract its matched edges.",
+    "labels": [
+      "parabolic_match",
+      "incidence_signs",
+      "parabolic_wall",
+      "parabolic_homology",
+      "parabolic_degrees"
+    ],
+    "entryPoints": {
+      "parabolic_match": "BGG.RootWords.Parabolic.matching",
+      "incidence_signs": "BGG.BruhatMatching.exists_signs",
+      "parabolic_wall": "BGG.GabberJoseph.translated_contractible",
+      "parabolic_homology": "BGG.GabberJoseph.total_exact",
+      "parabolic_degrees": "BGG.GabberJoseph.exact_interior"
+    }
+  },
+  "G": {
+    "question": "How far does each formal claim extend?",
+    "summary": "Check conventions, counterexamples and the boundary of the formal verification.",
+    "labels": []
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "formalLibrary": {
+    "toolchain": "leanprover/lean4:v4.35.0-rc2",
+    "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+    "modules": 1196,
+    "umbrella": "BGG",
+    "constantEntriesChecked": 31982,
+    "indexedDeclarations": 8549,
+    "kinds": {
+      "abbrev": 201,
+      "constructor": 37,
+      "def": 2012,
+      "inductive": 5,
+      "instance": 32,
+      "structure": 23,
+      "theorem": 6239
+    },
+    "allowedAxioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "placeholders": 0,
+    "scope": "Every Lean module in BGG and the BGG entry point. The axiom pass includes compiler-generated and private constants. The index covers distinct non-internal BGG names with a source range."
+  },
+  "blueprint": {
+    "chapters": 7,
+    "bookSections": 92,
+    "reviewSections": 9,
+    "appendices": 7,
+    "nodes": 408,
+    "kinds": {
+      "corollary": 64,
+      "definition": 56,
+      "lemma": 84,
+      "proposition": 1,
+      "theorem": 203
+    },
+    "proofs": 352,
+    "dependencies": 1110,
+    "crossChapter": 469,
+    "leanReferences": 1132,
+    "mathExpressions": 2618,
+    "nodeStatus": "formalizedWithAncestors",
+    "checks": [
+      "vbp check",
+      "native graph",
+      "proof links",
+      "Lean declaration names",
+      "chapter and section order"
+    ],
+    "manifestSchema": 11
+  },
+  "chapters": [
+    {
+      "key": "0",
+      "title": "Review of Semisimple Lie Algebras",
+      "sections": 9,
+      "statements": 25,
+      "citedDeclarations": 58,
+      "citedModules": 26
+    },
+    {
+      "key": "1",
+      "title": "Category O: Basics",
+      "sections": 16,
+      "statements": 82,
+      "citedDeclarations": 195,
+      "citedModules": 95
+    },
+    {
+      "key": "2",
+      "title": "Characters of Finite Dimensional Modules",
+      "sections": 7,
+      "statements": 18,
+      "citedDeclarations": 48,
+      "citedModules": 19
+    },
+    {
+      "key": "3",
+      "title": "Category O: Methods",
+      "sections": 15,
+      "statements": 70,
+      "citedDeclarations": 170,
+      "citedModules": 85
+    },
+    {
+      "key": "4",
+      "title": "Highest Weight Modules I",
+      "sections": 14,
+      "statements": 34,
+      "citedDeclarations": 89,
+      "citedModules": 46
+    },
+    {
+      "key": "5",
+      "title": "Highest Weight Modules II",
+      "sections": 9,
+      "statements": 40,
+      "citedDeclarations": 91,
+      "citedModules": 51
+    },
+    {
+      "key": "6",
+      "title": "Extensions and Resolutions",
+      "sections": 15,
+      "statements": 42,
+      "citedDeclarations": 130,
+      "citedModules": 80
+    },
+    {
+      "key": "7",
+      "title": "Translation Functors",
+      "sections": 16,
+      "statements": 48,
+      "citedDeclarations": 170,
+      "citedModules": 88
+    },
+    {
+      "key": "A",
+      "title": "Ordered words and the PBW theorem",
+      "sections": 4,
+      "statements": 9,
+      "citedDeclarations": 27,
+      "citedModules": 13
+    },
+    {
+      "key": "B",
+      "title": "Finite representations and invariant polynomials",
+      "sections": 7,
+      "statements": 14,
+      "citedDeclarations": 59,
+      "citedModules": 32
+    },
+    {
+      "key": "C",
+      "title": "The integral reflection group",
+      "sections": 4,
+      "statements": 6,
+      "citedDeclarations": 24,
+      "citedModules": 14
+    },
+    {
+      "key": "D",
+      "title": "Length in the ambient and integral Weyl groups",
+      "sections": 3,
+      "statements": 4,
+      "citedDeclarations": 14,
+      "citedModules": 3
+    },
+    {
+      "key": "E",
+      "title": "Finite length and exchange",
+      "sections": 5,
+      "statements": 8,
+      "citedDeclarations": 18,
+      "citedModules": 10
+    },
+    {
+      "key": "F",
+      "title": "A parabolic BGG resolution",
+      "sections": 5,
+      "statements": 8,
+      "citedDeclarations": 45,
+      "citedModules": 21
+    },
+    {
+      "key": "G",
+      "title": "Guide to the formal statements",
+      "sections": 4,
+      "statements": 0,
+      "citedDeclarations": 0,
+      "citedModules": 0
+    }
+  ],
+  "packages": {
+    "mathlib": {
+      "url": "https://github.com/leanprover-community/mathlib4",
+      "commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+    },
+    "VersoBlueprint": {
+      "url": "https://github.com/leanprover/verso-blueprint",
+      "commit": "4943d3335ffa9221a39949e60836a8ad5dc2a456"
+    },
+    "verso": {
+      "url": "https://github.com/leanprover/verso",
+      "commit": "304b8561790c50222551c937ce02928df0d5b445"
+    }
+  },
+  "referenceEdges": 73240,
+  "moduleGuide": {
+    "cited": 555,
+    "imported": 619,
+    "related": 22
+  },
+  "examples": {
+    "chapterProofs": 7,
+    "mathExpressions": 12
+  },
+  "formalFingerprint": "503089fde0d3bbba7a19b153e31ad7b69db71818a7048f2480fe25d5e3decda4",
+  "blueprintFingerprint": "c5d3718f1f6062a20dce0b4d7197abe4d6476a5e06a767e06c41bfead274d790",
+  "hashConvention": "SHA-256 of sorted JSON path-to-digest maps. CRLF is normalized to LF in text inputs."
+}

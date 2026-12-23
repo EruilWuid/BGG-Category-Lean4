@@ -1,0 +1,577 @@
+[
+  {
+    "chapter": 0,
+    "title": "Review of Semisimple Lie Algebras",
+    "book_page": 1,
+    "sections": [
+      {
+        "section": "0.1",
+        "title": "Cartan Decomposition",
+        "book_page": 1
+      },
+      {
+        "section": "0.2",
+        "title": "Root Systems",
+        "book_page": 3
+      },
+      {
+        "section": "0.3",
+        "title": "Weyl Groups",
+        "book_page": 4
+      },
+      {
+        "section": "0.4",
+        "title": "Chevalley–Bruhat Ordering of W",
+        "book_page": 5,
+        "mathTitle": "Chevalley–Bruhat Ordering of $W$"
+      },
+      {
+        "section": "0.5",
+        "title": "Universal Enveloping Algebras",
+        "book_page": 6
+      },
+      {
+        "section": "0.6",
+        "title": "Integral Weights",
+        "book_page": 7
+      },
+      {
+        "section": "0.7",
+        "title": "Representations",
+        "book_page": 8
+      },
+      {
+        "section": "0.8",
+        "title": "Finite Dimensional Modules",
+        "book_page": 9
+      },
+      {
+        "section": "0.9",
+        "title": "Simple Modules for sl(2, C)",
+        "book_page": 9,
+        "mathTitle": "Simple Modules for $\\mathfrak{sl}_2(\\mathbb C)$"
+      }
+    ]
+  },
+  {
+    "chapter": 1,
+    "title": "Category O: Basics",
+    "book_page": 13,
+    "sections": [
+      {
+        "section": "1.1",
+        "title": "Axioms and Consequences",
+        "book_page": 13
+      },
+      {
+        "section": "1.2",
+        "title": "Highest Weight Modules",
+        "book_page": 15
+      },
+      {
+        "section": "1.3",
+        "title": "Verma Modules and Simple Modules",
+        "book_page": 17
+      },
+      {
+        "section": "1.4",
+        "title": "Maximal Vectors in Verma Modules",
+        "book_page": 18
+      },
+      {
+        "section": "1.5",
+        "title": "Example: sl(2, C)",
+        "book_page": 20,
+        "mathTitle": "Example: $\\mathfrak{sl}_2(\\mathbb C)$"
+      },
+      {
+        "section": "1.6",
+        "title": "Finite Dimensional Modules",
+        "book_page": 20
+      },
+      {
+        "section": "1.7",
+        "title": "Action of the Center",
+        "book_page": 22
+      },
+      {
+        "section": "1.8",
+        "title": "Central Characters and Linked Weights",
+        "book_page": 24
+      },
+      {
+        "section": "1.9",
+        "title": "Harish-Chandra Homomorphism",
+        "book_page": 25
+      },
+      {
+        "section": "1.10",
+        "title": "Harish-Chandra’s Theorem",
+        "book_page": 26
+      },
+      {
+        "section": "1.11",
+        "title": "Category O is Artinian",
+        "book_page": 28
+      },
+      {
+        "section": "1.12",
+        "title": "Subcategories Oχ",
+        "book_page": 30,
+        "mathTitle": "Subcategories $\\mathcal O_\\chi$"
+      },
+      {
+        "section": "1.13",
+        "title": "Blocks",
+        "book_page": 30
+      },
+      {
+        "section": "1.14",
+        "title": "Formal Characters of Finite Dimensional Modules",
+        "book_page": 32
+      },
+      {
+        "section": "1.15",
+        "title": "Formal Characters of Modules in O",
+        "book_page": 33
+      },
+      {
+        "section": "1.16",
+        "title": "Formal Characters of Verma Modules",
+        "book_page": 34
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "title": "Characters of Finite Dimensional Modules",
+    "book_page": 37,
+    "sections": [
+      {
+        "section": "2.1",
+        "title": "Summary of Prerequisites",
+        "book_page": 37
+      },
+      {
+        "section": "2.2",
+        "title": "Formal Characters Revisited",
+        "book_page": 38
+      },
+      {
+        "section": "2.3",
+        "title": "The Functions p and q",
+        "book_page": 38,
+        "mathTitle": "The Functions $p$ and $q$"
+      },
+      {
+        "section": "2.4",
+        "title": "Formulas of Weyl and Kostant",
+        "book_page": 40
+      },
+      {
+        "section": "2.5",
+        "title": "Dimension Formula",
+        "book_page": 41
+      },
+      {
+        "section": "2.6",
+        "title": "Maximal Submodule of M(λ) for dominant integral λ",
+        "book_page": 43,
+        "mathTitle": "Maximal Submodule of $M(\\lambda)$, $\\lambda\\in\\Lambda^+$"
+      },
+      {
+        "section": "2.7",
+        "title": "Related Topics",
+        "book_page": 45
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "title": "Category O: Methods",
+    "book_page": 47,
+    "sections": [
+      {
+        "section": "3.1",
+        "title": "Hom and Ext",
+        "book_page": 47
+      },
+      {
+        "section": "3.2",
+        "title": "Duality in O",
+        "book_page": 49
+      },
+      {
+        "section": "3.3",
+        "title": "Duals of Highest Weight Modules",
+        "book_page": 51
+      },
+      {
+        "section": "3.4",
+        "title": "The Reflection Group W[λ]",
+        "book_page": 52,
+        "mathTitle": "The Reflection Group $W_{[\\lambda]}$"
+      },
+      {
+        "section": "3.5",
+        "title": "Dominant and Antidominant Weights",
+        "book_page": 54
+      },
+      {
+        "section": "3.6",
+        "title": "Tensoring Verma Modules with Finite Dimensional Modules",
+        "book_page": 56
+      },
+      {
+        "section": "3.7",
+        "title": "Standard Filtrations",
+        "book_page": 58
+      },
+      {
+        "section": "3.8",
+        "title": "Projectives in O",
+        "book_page": 60
+      },
+      {
+        "section": "3.9",
+        "title": "Indecomposable Projectives",
+        "book_page": 62
+      },
+      {
+        "section": "3.10",
+        "title": "Standard Filtrations of Projectives",
+        "book_page": 64
+      },
+      {
+        "section": "3.11",
+        "title": "BGG Reciprocity",
+        "book_page": 65
+      },
+      {
+        "section": "3.12",
+        "title": "Example: sl(2, C)",
+        "book_page": 66,
+        "mathTitle": "Example: $\\mathfrak{sl}_2(\\mathbb C)$"
+      },
+      {
+        "section": "3.13",
+        "title": "Projective Generators and Finite Dimensional Algebras",
+        "book_page": 68
+      },
+      {
+        "section": "3.14",
+        "title": "Contravariant Forms",
+        "book_page": 68
+      },
+      {
+        "section": "3.15",
+        "title": "Universal Construction",
+        "book_page": 70
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "title": "Highest Weight Modules I",
+    "book_page": 73,
+    "sections": [
+      {
+        "section": "4.1",
+        "title": "Simple Submodules of Verma Modules",
+        "book_page": 74
+      },
+      {
+        "section": "4.2",
+        "title": "Homomorphisms Between Verma Modules",
+        "book_page": 75
+      },
+      {
+        "section": "4.3",
+        "title": "Special Case: Dominant Integral Weights",
+        "book_page": 76
+      },
+      {
+        "section": "4.4",
+        "title": "Simplicity Criterion: Integral Case",
+        "book_page": 77
+      },
+      {
+        "section": "4.5",
+        "title": "Existence of Embeddings: Preliminaries",
+        "book_page": 78
+      },
+      {
+        "section": "4.6",
+        "title": "Existence of Embeddings: Integral Case",
+        "book_page": 79
+      },
+      {
+        "section": "4.7",
+        "title": "Existence of Embeddings: General Case",
+        "book_page": 81
+      },
+      {
+        "section": "4.8",
+        "title": "Simplicity Criterion: General Case",
+        "book_page": 82
+      },
+      {
+        "section": "4.9",
+        "title": "Blocks of O Revisited",
+        "book_page": 83
+      },
+      {
+        "section": "4.10",
+        "title": "Example: Antidominant Projectives",
+        "book_page": 84
+      },
+      {
+        "section": "4.11",
+        "title": "Application to sl(3, C)",
+        "book_page": 85,
+        "mathTitle": "Application to $\\mathfrak{sl}_3(\\mathbb C)$"
+      },
+      {
+        "section": "4.12",
+        "title": "Shapovalov Elements",
+        "book_page": 86
+      },
+      {
+        "section": "4.13",
+        "title": "Proof of Shapovalov’s Theorem",
+        "book_page": 88
+      },
+      {
+        "section": "4.14",
+        "title": "A Look Back at Verma’s Thesis",
+        "book_page": 90
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "title": "Highest Weight Modules II",
+    "book_page": 93,
+    "sections": [
+      {
+        "section": "5.1",
+        "title": "BGG Theorem",
+        "book_page": 93
+      },
+      {
+        "section": "5.2",
+        "title": "Bruhat Ordering",
+        "book_page": 94
+      },
+      {
+        "section": "5.3",
+        "title": "Jantzen Filtration",
+        "book_page": 95
+      },
+      {
+        "section": "5.4",
+        "title": "Example: sl(3, C)",
+        "book_page": 97,
+        "mathTitle": "Example: $\\mathfrak{sl}_3(\\mathbb C)$"
+      },
+      {
+        "section": "5.5",
+        "title": "Application to BGG Theorem",
+        "book_page": 98
+      },
+      {
+        "section": "5.6",
+        "title": "Key Lemma",
+        "book_page": 98
+      },
+      {
+        "section": "5.7",
+        "title": "Proof of Jantzen’s Theorem",
+        "book_page": 100
+      },
+      {
+        "section": "5.8",
+        "title": "Determinant Formula",
+        "book_page": 102
+      },
+      {
+        "section": "5.9",
+        "title": "Details of Shapovalov’s Proof",
+        "book_page": 103
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "title": "Extensions and Resolutions",
+    "book_page": 107,
+    "sections": [
+      {
+        "section": "6.1",
+        "title": "BGG Resolution of a Finite Dimensional Module",
+        "book_page": 108
+      },
+      {
+        "section": "6.2",
+        "title": "Weak BGG Resolution",
+        "book_page": 109
+      },
+      {
+        "section": "6.3",
+        "title": "Exactness of the Sequence",
+        "book_page": 110
+      },
+      {
+        "section": "6.4",
+        "title": "Weights of the Exterior Powers",
+        "book_page": 111
+      },
+      {
+        "section": "6.5",
+        "title": "Extensions of Verma Modules",
+        "book_page": 113
+      },
+      {
+        "section": "6.6",
+        "title": "Application: Bott’s Theorem",
+        "book_page": 115
+      },
+      {
+        "section": "6.7",
+        "title": "Squares",
+        "book_page": 116
+      },
+      {
+        "section": "6.8",
+        "title": "Maps in a BGG Resolution",
+        "book_page": 118
+      },
+      {
+        "section": "6.9",
+        "title": "Homological Dimension",
+        "book_page": 120
+      },
+      {
+        "section": "6.10",
+        "title": "Higher Ext Groups",
+        "book_page": 122
+      },
+      {
+        "section": "6.11",
+        "title": "Vanishing Criteria for higher Ext",
+        "book_page": 123,
+        "mathTitle": "Vanishing Criteria for $\\operatorname{Ext}^n$"
+      },
+      {
+        "section": "6.12",
+        "title": "Computation of Ext for a Verma and a dual Verma",
+        "book_page": 124,
+        "mathTitle": "Computation of $\\operatorname{Ext}^n_{\\mathcal O}(M(\\mu),M(\\lambda)^\\vee)$"
+      },
+      {
+        "section": "6.13",
+        "title": "Ext Criterion for Standard Filtrations",
+        "book_page": 125
+      },
+      {
+        "section": "6.14",
+        "title": "Characters in Terms of Ext in O",
+        "book_page": 126,
+        "mathTitle": "Characters in Terms of $\\operatorname{Ext}^\\bullet_{\\mathcal O}$"
+      },
+      {
+        "section": "6.15",
+        "title": "Comparison of Ext in O and Lie Algebra Cohomology",
+        "book_page": 127,
+        "mathTitle": "Comparison of $\\operatorname{Ext}^\\bullet_{\\mathcal O}$ and Lie Algebra Cohomology"
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "title": "Translation Functors",
+    "book_page": 129,
+    "sections": [
+      {
+        "section": "7.1",
+        "title": "Translation Functors",
+        "book_page": 130
+      },
+      {
+        "section": "7.2",
+        "title": "Adjoint Functor Property",
+        "book_page": 131
+      },
+      {
+        "section": "7.3",
+        "title": "Weyl Group Geometry",
+        "book_page": 132
+      },
+      {
+        "section": "7.4",
+        "title": "Nonintegral Weights",
+        "book_page": 134
+      },
+      {
+        "section": "7.5",
+        "title": "Key Lemma",
+        "book_page": 135
+      },
+      {
+        "section": "7.6",
+        "title": "Translation Functors and Verma Modules",
+        "book_page": 137
+      },
+      {
+        "section": "7.7",
+        "title": "Translation Functors and Simple Modules",
+        "book_page": 138
+      },
+      {
+        "section": "7.8",
+        "title": "Application: Category Equivalences",
+        "book_page": 138
+      },
+      {
+        "section": "7.9",
+        "title": "Translation to Upper Closures",
+        "book_page": 140
+      },
+      {
+        "section": "7.10",
+        "title": "Character Formulas",
+        "book_page": 142
+      },
+      {
+        "section": "7.11",
+        "title": "Translation Functors and Projective Modules",
+        "book_page": 143
+      },
+      {
+        "section": "7.12",
+        "title": "Translation From a Facet Closure",
+        "book_page": 144
+      },
+      {
+        "section": "7.13",
+        "title": "Example",
+        "book_page": 145
+      },
+      {
+        "section": "7.14",
+        "title": "Translation From a Wall",
+        "book_page": 146
+      },
+      {
+        "section": "7.15",
+        "title": "Wall-Crossing Functors",
+        "book_page": 148
+      },
+      {
+        "section": "7.16",
+        "title": "Self-Dual Projectives",
+        "book_page": 149
+      }
+    ]
+  }
+]

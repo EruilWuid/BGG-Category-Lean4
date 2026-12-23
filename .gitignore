@@ -1,0 +1,15 @@
+# Lake caches, generated HTML and local diagnostics
+.lake/
+_build/
+_out/
+site/
+__pycache__/
+*.pyc
+*.log
+*.olean
+*.ilean
+*.trace
+.vscode/
+.DS_Store
+Thumbs.db
+dist/

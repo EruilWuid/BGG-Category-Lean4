@@ -1,0 +1,8 @@
+This project includes adaptations of:
+VirasoroProject/VermaModule.lean
+VirasoroProject/LieAlgebraModuleUEA.lean
+Copyright (c) 2025 Kalle Kytölä.
+Licensed under the Apache License, Version 2.0.
+Source: https://github.com/kkytola/VirasoroProject
+Revision: 5ff4245383b2cdd4eea7a0524bc1274c32041eb4
+The adapted code uses local BGG interfaces and a pinned newer mathlib version.
